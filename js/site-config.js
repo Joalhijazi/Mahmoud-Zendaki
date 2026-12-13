@@ -3,7 +3,7 @@
 window.SITE_CONFIG = {
   assets: {
     "LOGO-01": "assets/images/Logo-01-white.png",
-    "IMAGE-01": "assets/images/1.jpeg",
+    "IMAGE-01": "assets/images/1.jpg",
     "IMAGE-02": "assets/images/2.jpg",
     "IMAGE-03": "assets/images/3.jpg",
     "STEP-01": "assets/videos/a1.png",
